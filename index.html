@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Building</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- A form, so the reset button can switch every light off without JavaScript -->
+  <form class="night">
+
+    <div class="sky" aria-hidden="true">
+      <i class="stars"></i>
+      <i class="moon"></i>
+      <i class="dawn"></i>
+      <i class="sun"></i>
+      <i class="city"></i>
+    </div>
+
+    <div class="building">
+      <div class="roof" aria-hidden="true"><i class="tank"></i><i class="antenna"></i></div>
+
+      <div class="windows">
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 1: someone coding at 4 am">
+          <span class="room coder">
+            <i class="clock"></i>
+            <i class="desk"></i>
+            <i class="monitor"></i>
+            <i class="code"></i>
+            <i class="body"></i>
+            <i class="head"></i>
+            <i class="mug"></i>
+            <i class="steam"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 2: a cat on the windowsill">
+          <span class="room cat">
+            <i class="picture"></i>
+            <i class="tail"></i>
+            <i class="body"></i>
+            <i class="head"></i>
+            <i class="ears"></i>
+            <i class="eyes"></i>
+            <i class="sill"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 3: someone flipping a roti">
+          <span class="room cook">
+            <i class="hood"></i>
+            <i class="counter"></i>
+            <i class="flame"></i>
+            <i class="pan"></i>
+            <i class="roti"></i>
+            <i class="body"></i>
+            <i class="head"></i>
+            <i class="arm"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 4: a fish tank">
+          <span class="room fish">
+            <i class="stand"></i>
+            <i class="tank"></i>
+            <i class="weed"></i>
+            <i class="fish-a"></i>
+            <i class="fish-b"></i>
+            <i class="bubble-a"></i>
+            <i class="bubble-b"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 5: empty, for now">
+          <span class="room empty">
+            <i class="cord"></i>
+            <i class="bulb"></i>
+            <i class="box"></i>
+            <i class="tape"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 6: a party for two">
+          <span class="room party">
+            <i class="beam-a"></i>
+            <i class="beam-b"></i>
+            <i class="string"></i>
+            <i class="ball"></i>
+            <i class="dancer-a"></i>
+            <i class="dancer-b"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 7: movie night">
+          <span class="room movie">
+            <i class="screen"></i>
+            <i class="head-a"></i>
+            <i class="head-b"></i>
+            <i class="sofa"></i>
+            <i class="bowl"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 8: asleep with a book">
+          <span class="room reader">
+            <i class="lamp"></i>
+            <i class="light"></i>
+            <i class="chair"></i>
+            <i class="body"></i>
+            <i class="head"></i>
+            <i class="book"></i>
+            <i class="z-a"></i>
+            <i class="z-b"></i>
+          </span>
+        </label>
+
+        <label class="window">
+          <input type="checkbox" aria-label="Flat 9: empty, for now">
+          <span class="room empty">
+            <i class="cord"></i>
+            <i class="bulb"></i>
+            <i class="box"></i>
+            <i class="tape"></i>
+          </span>
+        </label>
+      </div>
+
+      <div class="ground" aria-hidden="true">
+        <i class="door"></i>
+        <div class="stall"><i class="awning"></i><i class="kettle"></i><i class="puff"></i><b>CHAI</b></div>
+      </div>
+    </div>
+
+    <!-- This must come after the windows: the CSS counter counts them first -->
+    <div class="words">
+      <h1>Night Building</h1>
+      <p class="line-night">Everyone's asleep. Or are they? Pick a window.</p>
+      <p class="line-dawn">You woke everyone up. Good morning!</p>
+      <p class="count"></p>
+      <button type="reset">Lights out</button>
+    </div>
+
+  </form>
+
+</body>
+</html>
