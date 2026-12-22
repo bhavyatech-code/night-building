@@ -2,7 +2,7 @@
 
 An apartment building where every window hides a tiny animated scene. Light all nine and the sun comes up.
 
-**Live demo:** add your GitHub Pages link here
+**Live demo:** https://bhavyatech-code.github.io/night-building/
 
 Built with only HTML and CSS. No JavaScript, no images.
 
